@@ -17,3 +17,5 @@
 [CFN-9: update pipeline for running separate game](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/9)
 
 [CFN-10: update readme.md](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/10)
+
+[CFN-11: use static pipeline runner](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/11)

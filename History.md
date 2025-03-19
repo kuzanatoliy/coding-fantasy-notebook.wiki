@@ -1,12 +1,12 @@
-[CFN-1: clone repository](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/1)
+[CFN-1: clone repository](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/1) - Done
 
-[CFN-2: update dependencies](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/2)
+[CFN-2: update dependencies](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/2) - Done
 
-[CFN-3: try to use modern eslint version (poc)](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/3)
+[CFN-3: try to use modern eslint version (poc)](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/3) - Done
 
 [CFN-4: authorization by email](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/4)
 
-[CFN-5: commitlint](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/5)
+[CFN-5: commitlint](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/5) - Done
 
 [CFN-6: configure environment for the project](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/6)
 
@@ -16,6 +16,6 @@
 
 [CFN-9: update pipeline for running separate game](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/9)
 
-[CFN-10: update readme.md](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/10)
+[CFN-10: update readme.md](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/10) - Done
 
 [CFN-11: use static pipeline runner](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/11)

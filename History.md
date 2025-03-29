@@ -4,7 +4,7 @@
 
 [CFN-3: try to use modern eslint version (poc)](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/3) - Done
 
-[CFN-4: authorization by email](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/4)
+[CFN-4: authorization by email](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/4) - Done
 
 [CFN-5: commitlint](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/5) - Done
 

@@ -8,9 +8,9 @@
 
 [CFN-5: commitlint](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/5) - Done
 
-[CFN-6: configure environment for the project](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/6)
+[CFN-6: configure environment for the project](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/6) - Done
 
-[CFN-7: add solutions for Flex Box Adventure](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/7)
+[CFN-7: add solutions for Flex Box Adventure](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/7) - Done
 
 [CFN-8: add solutions for Grid Attack](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/8)
 

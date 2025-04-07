@@ -14,7 +14,7 @@
 
 [CFN-8: add solutions for Grid Attack](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/8)
 
-[CFN-9: update pipeline for running separate game](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/9)
+[CFN-9: update pipeline for running separate game](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/9) - Done
 
 [CFN-10: update readme.md](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/10) - Done
 

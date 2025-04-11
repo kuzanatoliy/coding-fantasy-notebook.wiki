@@ -12,7 +12,7 @@
 
 [CFN-7: add solutions for Flex Box Adventure](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/7) - Done
 
-[CFN-8: add solutions for Grid Attack](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/8)
+[CFN-8: add solutions for Grid Attack](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/8) - Done
 
 [CFN-9: update pipeline for running separate game](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/9) - Done
 
@@ -22,4 +22,4 @@
 
 [CFN-12: add solutions for MCP Panic levels](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/28)
 
-[CFN-13: remove login functionality](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/29)
+[CFN-13: remove login functionality](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/29) - Done

@@ -18,8 +18,8 @@
 
 [CFN-10: update readme.md](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/10) - Done
 
-[CFN-11: use static pipeline runner](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/11)
+[CFN-11: use static pipeline runner](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/11) - Done
 
-[CFN-12: add solutions for MCP Panic levels](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/28)
+[CFN-12: add solutions for MCP Panic levels](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/28) - Done
 
 [CFN-13: remove login functionality](https://github.com/kuzanatoliy/coding-fantasy-notebook/issues/29) - Done
